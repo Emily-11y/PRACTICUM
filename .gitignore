@@ -1,0 +1,33 @@
+
+# Entorno virtual Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Scala y herramientas de compilación
+.scala-build/
+.bsp/
+.metals/
+target/
+*.class
+*.tasty
+
+# Datasets grandes
+data/raw/
+data/interim/
+data/processed/
+*.csv
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+~$*.docx
+
+# Archivos privados
+.env
+.env.*
